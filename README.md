@@ -159,7 +159,7 @@ Página 5 (Modo Despertador / Alarmas Diarias - DISPLAY_PAGE_MODE = 5):
 
 | Periférico | Pin Módulo / Botón | Pin NodeMCU | GPIO ESP8266 | Función / Configuración |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pantalla TFT** | **VCC** | **VIN (5V)** ó **3V3** | - | Alimentación eléctrica |
+| **Pantalla TFT** | **VCC** | **3V3** | - | Alimentación eléctrica (3.3V) |
 | **Pantalla TFT** | **GND** | **GND** | - | Tierra común |
 | **Pantalla TFT** | **CS** | **D8** | GPIO15 | TFT Chip Select |
 | **Pantalla TFT** | **RESET / RST** | **D4** | GPIO2 | Reset del controlador TFT |
@@ -181,7 +181,7 @@ Página 5 (Modo Despertador / Alarmas Diarias - DISPLAY_PAGE_MODE = 5):
      BOTONES Y BUZZER                     LOLIN NODEMCU V3 (ESP8266)                   PANTALLA TFT ILI9341 2.8"
   +---------------------+               +----------------------------+                +-------------------------+
   |                     |               |                            |                |                         |
-  | [Pulsador 1: Prev]  +---------------+ D1 (GPIO5)             VIN +----------------+ VCC (VIN / 5V)          |
+  | [Pulsador 1: Prev]  +---------------+ D1 (GPIO5)             3V3 +----------------+ VCC (3.3V)              |
   |   (Terminal a GND)  |               |                            |                |                         |
   |                     |               |                            |                |                         |
   | [Pulsador 2: Next]  +---------------+ D2 (GPIO4)             GND +--------+-------+ GND                     |
